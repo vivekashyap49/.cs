@@ -6,7 +6,7 @@ using System.Text;
 using System.Text.RegularExpressions;
 namespace IPA12_IPA12
 {
-import java.util.*;;
+
 public class IPA12 {
     public static void Main(string[] args) {
         Scanner sc = new Scanner();
