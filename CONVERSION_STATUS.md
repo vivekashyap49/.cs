@@ -31,3 +31,6 @@ Targeted fixes were also made for identified issues, including:
 - A GitHub Actions build workflow is included: .github/workflows/build.yml.
 - The workflow is active, but no workflow run result is currently available in the repository. Therefore, a successful full-repository compile has **not** been verified.
 - The conversion should be treated as a broad first pass until the build workflow runs successfully and each assessment solution is checked against its sample input/output.
+
+
+CI validation branch created to run the .NET 8 build workflow against the current conversion.
