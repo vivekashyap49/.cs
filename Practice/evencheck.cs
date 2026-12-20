@@ -13,7 +13,7 @@ public class EvenCheck
 {
     public static void Main(string[] args) 
     {
-        int n;
+
         Scanner sc = new Scanner();
         int count = 0;
         /*
