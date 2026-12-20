@@ -16,7 +16,7 @@ public class Smallest_Character {
         for (int i = 0; i < s.Length; i++)
         {
             for (int j = 0; j <= i; j++) {
-                if(char.compare(c,s[j])>0) // arijit = a
+                if(c.CompareTo(s[j])>0) // arijit = a
                 {
                     c = s[j];
                 }
