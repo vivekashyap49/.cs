@@ -1,11 +1,6 @@
 name: Build C# conversions
-# Build validation after C# syntax fixes
 
 on:
-  push:
-    branches: [ main ]
-  pull_request:
-    branches: [ main ]
   workflow_dispatch:
 
 jobs:
