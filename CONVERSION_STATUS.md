@@ -33,6 +33,6 @@ Targeted fixes were also made for identified issues, including:
 - A .NET 8 library project is included: TCS-IPA-CSharp.csproj.
 - A GitHub Actions build workflow is included: .github/workflows/build.yml.
 - GitHub Actions run [#53](https://github.com/vivekashyap49/.cs/actions/runs/50593674829) completed successfully on 20 December 2026 using .NET 8: **0 warnings and 0 errors**.
-- The CI workflow ran sample regression tests for IPA08, IPA10, IPA11, IPA12, IPA13 and IPA23; **all six passed**.
+- The CI workflow ran sample regression tests for IPA08, IPA10, IPA11, IPA12, IPA13 and IPA23; **all seven sample scenarios passed across six IPA solutions**.
 - The full collection compiles together, and the selected sample tests check representative object, filtering, sorting, aggregation and grade-update behaviour. The remaining IPA and standalone programs have not all been independently tested against every sample and edge case.
 - The temporary CI-validation pull request #1 was closed after the workflow was moved to and verified on `main`.
