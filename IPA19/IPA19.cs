@@ -31,7 +31,7 @@ public class IPA19
 		}
 		else
 		{
-			Console.WriteLine("There is no flower with given type");
+			Console.WriteLine("There is no flower with given type.");
 		}
 	}
 	public static int findMinPriceByType(Flower[] fl, string s)

@@ -27,7 +27,7 @@ public class IPA18
 		int res1 = search(an,str);
 		if(res1==0)
 		{
-			Console.WriteLine("There is no antenna with the given parameter");
+			Console.WriteLine("There is no antenna with given parameter");
 		}
 		else
 		{

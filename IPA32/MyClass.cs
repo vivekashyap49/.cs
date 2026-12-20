@@ -10,8 +10,8 @@ namespace IPA32_MyClass
 public class MyClass {
     public static void Main(string[] args) {
         Scanner sc = new Scanner();
-        TravelAgencies[] ta = new TravelAgencies[3];
-        for(int i =0; i<3; i++)
+        TravelAgencies[] ta = new TravelAgencies[4];
+        for(int i =0; i<ta.Length; i++)
         {
             int a = sc.nextInt();sc.nextLine();
             string b = sc.nextLine();
@@ -56,7 +56,7 @@ public class MyClass {
     {
         for(int i=0; i<ta.Length; i++)
         {
-            if(ta[i].getFlightFacility()==true && ta[i].getRegno()==reg && ta[i].getPackageType()==pt)
+            if(ta[i].getFlightFacility()==true && ta[i].getRegno()==reg && string.Equals(ta[i].getPackageType(), pt, StringComparison.OrdinalIgnoreCase))
             {
                 return ta[i];
             }

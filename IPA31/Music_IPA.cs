@@ -29,7 +29,7 @@ public class Music_IPA{
         }
         else
         {
-            Console.WriteLine("No playlist found");
+            Console.WriteLine("No playlist found.");
         }
         string[] ans2 = SortDur(m, dur);
         if(ans2!=null)
@@ -41,7 +41,7 @@ public class Music_IPA{
         }
         else
         {
-            Console.WriteLine("No playlist found with mentioned attribute");
+            Console.WriteLine("No playlist found with mentioned attribute.");
         }
      }
      public static int findAvg(Music[] m, int num)

@@ -40,8 +40,8 @@ public class NewspaperIPA {
         {
             Console.WriteLine("regNo-"+obj.getRegNo());
             Console.WriteLine("name-"+obj.getName());
-            Console.WriteLine("Publication Year"+obj.getPublicationYear());
-            Console.WriteLine("Price"+obj.getPrice()); 
+            Console.WriteLine("publicationYear-"+obj.getPublicationYear());
+            Console.WriteLine("price-"+obj.getPrice()); 
         }
         else{
             Console.WriteLine("No Newspaper found with the given name");

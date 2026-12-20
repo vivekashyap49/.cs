@@ -33,7 +33,7 @@ public class footwearProgram
 		}
 		else
 		{
-			Console.WriteLine("Footwear not avaliable");
+			Console.WriteLine("Footwear not available");
 		}
 
 		Footwear obj = getSecondHighestPriceByBrand(ft, ftName);
@@ -72,14 +72,12 @@ public class footwearProgram
 	
 	public static Footwear getSecondHighestPriceByBrand(Footwear[] ft, string name)
 	{
-		for(int i =0; i<ft.Length; i++)
-		{
-			if(string.Equals(ft[i].getName(), name, StringComparison.OrdinalIgnoreCase))
-			{
-				return ft[i];
-			}
-		}
-		return null;
+		Footwear[] matching = ft
+			.Where(x => string.Equals(x.getName(), name, StringComparison.OrdinalIgnoreCase))
+			.OrderByDescending(x => x.getPrice())
+			.ToArray();
+
+		return matching.Length >= 2 ? matching[1] : null;
 	}
 }
 

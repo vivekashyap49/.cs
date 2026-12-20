@@ -30,16 +30,16 @@ public class IPA3 {
         }
         else
         {
-            Console.WriteLine("No student found");
+            Console.WriteLine("There are no such dayscholar students");
         }
 
         Student ans2 = findStudentWithSecondHighestScore(student);
         if(ans2== null)
         {
-            Console.WriteLine("No student found");
+            Console.WriteLine("There are no student from non day scholar");
         }
         else{
-            Console.WriteLine(ans2.getRollNo()+"#"+ans2.getName()+"#"+ans2.getScore());
+            Console.WriteLine(ans2.getRollNo()+"#"+ans2.getName()+"#"+ans2.getScore().ToString("0.0################", CultureInfo.InvariantCulture));
         }
     }
     public static int findCountofDayscholarStudents(Student[] student)
@@ -60,26 +60,17 @@ public class IPA3 {
     }
     public static Student findStudentWithSecondHighestScore(Student[] student)
     {
-        double[] arr = new double[0];  // length of array = 0
-        for(int i=0; i<student.Length; i++)
+        Student[] eligible = student
+            .Where(s => !s.getDayScholar())
+            .OrderByDescending(s => s.getScore())
+            .ToArray();
+
+        if (eligible.Length < 2)
         {
-            if(student[i].getDayScholar()==false)
-            {
-                arr = JavaCompat.CopyOf(arr,arr.Length+1); // length of array = 1
-                arr[arr.Length-1] = student[i].getScore();
-            }
-        }
-        Array.Sort(arr);
-        double shs = arr[arr.Length-2];
-        for(int i=0; i<student.Length; i++)
-        {
-            if(student[i].getScore()== shs)
-            {
-                return student[i];
-            }
+            return null;
         }
 
-        return null;
+        return eligible[1];
     }
 }
 public class Student

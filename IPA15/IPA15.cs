@@ -28,7 +28,7 @@ public class IPA15 {
             Console.WriteLine(ans1);
         }
         else{
-            Console.WriteLine("The brand is not available");
+            Console.WriteLine("The given Brand is not available");
         }
 
         int ans2 = getPhoneIdBasedOnOs(ph,os);

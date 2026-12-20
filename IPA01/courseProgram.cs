@@ -47,7 +47,7 @@ public class courseProgram
 		}
 		else
 		{
-			Console.WriteLine("No Course found with mentioned attribute.");
+			Console.WriteLine("No Course found with mentioned attributes.");
 		}
 	}
 	public static int findAvgOfQuizByAdmin(Course[]course, string ad)

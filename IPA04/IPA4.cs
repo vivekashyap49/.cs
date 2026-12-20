@@ -29,11 +29,11 @@ public class IPA4 {
         College pin = findCollegeWithMaximumPincode(college);
         if(pin!=null)
         {
-            Console.WriteLine("ID : "+pin.getId());
-            Console.WriteLine("Name : "+pin.getName());
-            Console.WriteLine("Contact No : "+pin.getContactNo());
-            Console.WriteLine("Address : "+pin.getAddress());
-            Console.WriteLine("Pin : "+pin.getPin());
+            Console.WriteLine("id-"+pin.getId());
+            Console.WriteLine("name-"+pin.getName());
+            Console.WriteLine("contactNo-"+pin.getContactNo());
+            Console.WriteLine("address-"+pin.getAddress());
+            Console.WriteLine("pincode-"+pin.getPin());
         }
         else{
             Console.WriteLine("No college found with mentioned attribute");
@@ -42,11 +42,11 @@ public class IPA4 {
         College add = searchCollegeByAddress(college,address);
         if(add!=null)
         {
-            Console.WriteLine("ID : "+add.getId());
-            Console.WriteLine("Name : "+add.getName());
-            Console.WriteLine("Contact No : "+add.getContactNo());
-            Console.WriteLine("Address : "+add.getAddress());
-            Console.WriteLine("Pin : "+add.getPin());
+            Console.WriteLine("id-"+add.getId());
+            Console.WriteLine("name-"+add.getName());
+            Console.WriteLine("contactNo-"+add.getContactNo());
+            Console.WriteLine("address-"+add.getAddress());
+            Console.WriteLine("pincode-"+add.getPin());
         }
         else{
             Console.WriteLine("No college found with mentioned attribute");
