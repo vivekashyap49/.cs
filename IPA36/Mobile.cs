@@ -35,7 +35,7 @@ public class Mobile {
         if(ans2!=null)
         {
             for (int i = 0; i < ans2.Length; i++) {
-                Console.WriteLine(ans2[i].getBrand()+":"+ans2[i].getPrice());
+                Console.WriteLine(ans2[i].getBrand()+" : "+ans2[i].getPrice());
             }
         }
         else

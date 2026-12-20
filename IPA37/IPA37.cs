@@ -24,7 +24,7 @@ public class IPA37 {
         double ans1 = findSongDurationForArtist(s,ar);
         if(ans1!=0)
         {
-            Console.WriteLine(ans1);
+            Console.WriteLine(ans1.ToString("0.0################", CultureInfo.InvariantCulture));
         }
         else
         {

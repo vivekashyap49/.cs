@@ -36,8 +36,8 @@ namespace IPA50
 
             Console.WriteLine();
             Console.WriteLine("Before Transfer:");
-            Console.WriteLine("Account 1: " + from.AccountHolderName + " - " + from.AccountNumber + " - " + from.Balance);
-            Console.WriteLine("Account 2: " + to.AccountHolderName + " - " + to.AccountNumber + " - " + to.Balance);
+            Console.WriteLine("Account 1: " + from.AccountHolderName + " - " + from.AccountNumber + " - " + FormatAmount(from.Balance));
+            Console.WriteLine("Account 2: " + to.AccountHolderName + " - " + to.AccountNumber + " - " + FormatAmount(to.Balance));
 
             try
             {
@@ -51,13 +51,17 @@ namespace IPA50
                 Console.WriteLine();
                 Console.WriteLine("Transaction Details:");
                 Console.WriteLine("Transaction Code: " + transaction.TransactionCode);
-                Console.WriteLine("Amount Transferred: " + transaction.Amount);
+                Console.WriteLine("Amount Transferred: " + FormatAmount(transaction.Amount));
                 Console.WriteLine("Timestamp: " + transaction.Timestamp);
             }
             catch (InsufficientBalanceException ex)
             {
                 Console.WriteLine(ex.Message);
             }
+        }
+        private static string FormatAmount(double value)
+        {
+            return value.ToString("0.0################", CultureInfo.InvariantCulture);
         }
     }
 

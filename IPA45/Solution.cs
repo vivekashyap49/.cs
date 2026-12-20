@@ -24,8 +24,8 @@ namespace IPA45_Solution
             
             if(yearlySalary != 0 && tax != 0)
             {
-                Console.WriteLine("Yearly salary of "+e.getName()+": "+yearlySalary);
-                Console.WriteLine("Tax to be paid by "+e.getName()+": "+tax);
+                Console.WriteLine("Yearly salary of "+e.getName()+": "+yearlySalary.ToString("0.0################", CultureInfo.InvariantCulture));
+                Console.WriteLine("Tax to be paid by "+e.getName()+": "+tax.ToString("0.0################", CultureInfo.InvariantCulture));
             }
         }
         

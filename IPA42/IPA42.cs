@@ -53,7 +53,7 @@ public class IPA42 {
         {
             Console.WriteLine(ans2.getId());
             Console.WriteLine(ans2.getDept());
-            Console.WriteLine(ans2.getSal());
+            Console.WriteLine(ans2.getSal().ToString("0.0################", CultureInfo.InvariantCulture));
         }
         else
         {

@@ -23,7 +23,7 @@ public class RemoveCar {
         if(ans!=null)
         {
             for (int i = 0; i < ans.Length; i++) {
-                Console.WriteLine(car[i].getId()+":"+ans[i].getName());
+                Console.WriteLine(ans[i].getId()+" : "+ans[i].getName());
             }
         }
         else
@@ -41,14 +41,18 @@ public class RemoveCar {
                 arr[arr.Length-1] = c[i];
             }  
         }
-        if(arr.Length>0)
-        {
-            return arr;
-        }
-        else
+        if(arr.Length == 0)
         {
             return null;
         }
+
+        int nextId = c[0].getId();
+        for (int i = 0; i < arr.Length; i++)
+        {
+            arr[i].setId(nextId++);
+        }
+
+        return arr;
     }
 }
 public class Car

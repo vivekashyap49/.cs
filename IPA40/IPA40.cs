@@ -27,7 +27,7 @@ public class IPA40 {
         {
             Console.WriteLine(ans1.getMake());
             Console.WriteLine(ans1.getModel());
-            Console.WriteLine(ans1.getPrice());
+            Console.WriteLine(ans1.getPrice().ToString("0.0################", CultureInfo.InvariantCulture));
             Console.WriteLine(ans1.getYear());
         }
         else
@@ -39,7 +39,7 @@ public class IPA40 {
         if(ans2 != null)
         {
             Console.WriteLine(ans2.getYear());
-            Console.WriteLine(ans2.getPrice());
+            Console.WriteLine(ans2.getPrice().ToString("0.0################", CultureInfo.InvariantCulture));
         }
         else
         {

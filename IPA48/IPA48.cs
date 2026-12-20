@@ -18,7 +18,7 @@ public class IPA48 {
         string ans = findValidScores(arr);
         if(ans!=null)
         {
-            Console.WriteLine("Valid scores are = "+ans);
+            Console.WriteLine("Valid Scores = "+ans);
         }
         else
         {

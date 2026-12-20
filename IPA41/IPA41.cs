@@ -28,14 +28,14 @@ namespace IPA41
             double depositResult = Deposit(accounts, depositAccount);
 
             if (withdrawResult >= 0)
-                Console.WriteLine(withdrawResult);
+                Console.WriteLine(withdrawResult.ToString("0.0################", CultureInfo.InvariantCulture));
             else if (withdrawResult == -1)
                 Console.WriteLine("Sorry - Insufficient balance");
 
             if (depositResult == -1)
                 Console.WriteLine("Sorry - Account not found");
             else
-                Console.WriteLine(depositResult);
+                Console.WriteLine(depositResult.ToString("0.0################", CultureInfo.InvariantCulture));
         }
 
         public static double Withdraw(BankAccount[] accounts, int accountNumber)

@@ -22,8 +22,8 @@ public class IPA44 {
         if(area != null && per != null)
         {
             for (int i = 0; i < 2; i++) {
-                Console.WriteLine(area[i]);
-                Console.WriteLine(per[i]);
+                Console.WriteLine(area[i].ToString("0.0################", CultureInfo.InvariantCulture));
+                Console.WriteLine(per[i].ToString("0.0################", CultureInfo.InvariantCulture));
             }
         }
         else
