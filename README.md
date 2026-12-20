@@ -100,7 +100,7 @@ Run one solution at a time because each file has its own entry point and model c
 
 ## Conversion and validation notes
 
-See [CONVERSION_STATUS.md](CONVERSION_STATUS.md). The C# files are first-pass language conversions with targeted corrections for identified Java-to-C# incompatibilities and several question/answer mismatches. Not every program has yet been independently compiled and checked against every sample input.
+See [CONVERSION_STATUS.md](CONVERSION_STATUS.md). The C# files are first-pass language conversions with targeted corrections for identified Java-to-C# incompatibilities and several question/answer mismatches. The complete .NET 8 project now builds successfully in GitHub Actions (run 46: 0 errors and 6 warnings). This confirms project-wide compilation, but does not certify every algorithm against every sample input; test individual solutions with their original sample data.
 
 ## Source attribution
 
