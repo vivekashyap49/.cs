@@ -20,7 +20,7 @@ public class Consonent_OddPosition {
         string s = sc.nextLine();
         string v = "aeiouAEIOU";
         for (int i = 0; i < s.Length; i++) {
-            if((i+1)%2!=0 && !v.Contains(char.toString(s[i])) && s[i]!=' ')
+            if((i+1)%2!=0 && !v.Contains(char.ToString(s[i])) && s[i]!=' ')
             {
                 Console.Write(s[i]);
             }
