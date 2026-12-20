@@ -29,7 +29,7 @@ public class SortingName {
         }
         for (int i = 0; i < str.Length; i++) {
             for (int j = i+1; j < str.Length; j++) {
-                if(str[i].compareTo(str[j])>0)
+                if(str[i].CompareTo(str[j])>0)
                 {
                     name = str[i];
                     str[i]=str[j];

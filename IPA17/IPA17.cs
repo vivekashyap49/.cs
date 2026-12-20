@@ -39,8 +39,8 @@ public class IPA17
             s[i] = new Stu(a,b,c,d,t,m,y);
         }
         char g = sc.nextLine()[0];
-        int m = sc.nextInt();sc.nextLine();
-        Stu[] ans1 = findStudentByGradeAndMonth(s,g,m);
+        int monthInput = sc.nextInt();sc.nextLine();
+        Stu[] ans1 = findStudentByGradeAndMonth(s,g,monthInput);
         if(ans1!=null)
         {
             for (int i = 0; i < ans1.Length; i++) 

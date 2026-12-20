@@ -132,8 +132,7 @@ public class Student : Person
     public string roll, course;
     public int sem;
     public double gpa;
-    public Student(string fn, string ln, int age, char gen, string roll, string course, int sem, double gpa) {
-        base(fn, ln, age, gen);
+    public Student(string fn, string ln, int age, char gen, string roll, string course, int sem, double gpa) : base(fn, ln, age, gen) {
         this.roll = roll;
         this.course = course;
         this.sem = sem;
@@ -168,9 +167,7 @@ public class Faculty : Person
 {
     public string id, dept, des;
     public double sal;
-    public Faculty(string fn, string ln, int age, char gen, string id, string dept, string des, double sal)
-    {
-        base(fn, ln, age, gen);
+    public Faculty(string fn, string ln, int age, char gen, string id, string dept, string des, double sal) : base(fn, ln, age, gen) {
         this.id = id;
         this.dept = dept;
         this.des = des;

@@ -21,9 +21,10 @@ public class MaxPrimeDiaMatrix {
         int row = sc.nextInt();
         Console.WriteLine("Enter number of columns : ");
         int col = sc.nextInt();
-        int[][] arr = new int[row][col];
+        int[][] arr = new int[row][];
         for(int i =0 ; i<row; i++)
         {
+            arr[i] = new int[col];
             for(int j=0; j<col; j++)
             {
                 arr[i][j]=sc.nextInt();

@@ -19,7 +19,6 @@ public class UniqueCharacters {
              }
          }
          Console.WriteLine(temp);
-         sc;
     }
 }
 

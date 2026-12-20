@@ -21,7 +21,8 @@ public class Armstrong {
         string num = sc.nextLine();
         int sum = 0;
         for (int i = 0; i < num.Length; i++) {
-            sum+= Math.Pow(int.Parse(Convert.ToString(num[i])),3);   
+            int digit = num[i] - '0';
+            sum += digit * digit * digit;   
         }
         if(sum == int.Parse(num))
         {

@@ -21,7 +21,7 @@ public class IPA20 {
         }
         string t = sc.nextLine();
         string n = sc.nextLine();
-        int ans1 = findAvgEnginePriceByType(eng,t);
+        double ans1 = findAvgEnginePriceByType(eng,t);
         if(ans1!=0)
         {
             Console.WriteLine(ans1);
@@ -39,9 +39,9 @@ public class IPA20 {
             }
         }
     }
-    public static int findAvgEnginePriceByType(Engine[]e, string t)
+    public static double findAvgEnginePriceByType(Engine[]e, string t)
     {
-        int sum=0, count=0;
+        double sum=0; int count=0;
         for (int i = 0; i < e.Length; i++) {
             if(string.Equals(e[i].getType(), t, StringComparison.OrdinalIgnoreCase))
             {
@@ -51,7 +51,7 @@ public class IPA20 {
         }
         if(count>0)
         {
-            int avg = sum/count;
+            double avg = sum/count;
             return avg;
         }
         else

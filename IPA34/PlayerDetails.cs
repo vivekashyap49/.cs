@@ -31,7 +31,7 @@ public class PlayerDetails
             {
                 for (int j = i+1; j < ans.Length; j++) 
                 {
-                    if(ans[i].getName().compareTo(ans[j].getName())>0)
+                    if(ans[i].getName().CompareTo(ans[j].getName())>0)
                     {
                         Player3 name = ans[i];
                         ans[i] = ans[j];

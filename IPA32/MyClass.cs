@@ -26,7 +26,6 @@ public class MyClass {
         Console.WriteLine(res1);
         int regNo = sc.nextInt();sc.nextLine();
         string packageType = sc.nextLine();
-        sc;
         TravelAgencies res2 = agencyDetailsForGivenIdAndType(ta,regNo,packageType);
         if(res2!=null)
         {

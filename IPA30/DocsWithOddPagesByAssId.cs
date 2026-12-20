@@ -21,9 +21,9 @@ public class DocsWithOddPagesByAssId {
             int a = sc.nextInt();sc.nextLine();
             string b = sc.nextLine();
             string c = sc.nextLine();
-            int d = sc.nextInt();
+            int pages = sc.nextInt();
             
-            doc[i] = new Document(a,b,c,d);
+            doc[i] = new Document(a,b,c,pages);
         }
         Document[] d = docWithOddPages(doc);
         if(d==null)

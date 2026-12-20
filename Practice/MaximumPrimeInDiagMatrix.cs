@@ -21,11 +21,12 @@ public class MaximumPrimeInDiagMatrix
         int i,j;
         Console.Write("Enter number of row/column :");
         int n = sc.nextInt();
-        int[][] arr = new int[n][n];
+        int[][] arr = new int[n][];
         int[] dia1 = new int[n];
         int[] dia2 = new int[n];
         for(i=0; i<n; i++)
         {
+            arr[i] = new int[n];
             for(j=0; j<n; j++)
             {
                 arr[i][j]=sc.nextInt();
