@@ -19,7 +19,7 @@ public class Consecutive2vowels {
     public static void Main(string[] args) {
         Scanner sc = new Scanner();
         string s = sc.nextLine().ToLowerInvariant();
-        string[] str = s.split(" ");
+        string[] str = s.Split(" ");
         int count=0;
         for (int i = 0; i < str.Length; i++) {
             for (int j = 1; j < str[i].Length; j++) {
