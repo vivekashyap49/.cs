@@ -14,7 +14,7 @@ public class IPA_practice1
         Scanner sc = new Scanner();
         string s = sc.nextLine();
         string[] word = null;
-        word = s.split(" ");
+        word = s.Split(" ");
         for(int i=0; i<word.Length; i++)
         {
             Console.WriteLine(word[i]);
