@@ -1,0 +1,3 @@
+Original question statement: https://github.com/Arijit-SE/Java-Solutions-TCS-IPA-Questions/blob/main/IPA4/IPA4.txt
+
+The source repository does not specify a reuse licence. The original question is linked here rather than reproduced verbatim.
