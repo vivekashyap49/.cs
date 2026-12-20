@@ -20,7 +20,7 @@ public class Find_CountWord
     public static void Main(string[] args) {
         Scanner sc = new Scanner();
         string str = sc.nextLine();
-        string[] arr = str.split(" ");
+        string[] arr = str.Split(" ");
         string s = sc.nextLine();
         string ch = "";
         int count = 0;
