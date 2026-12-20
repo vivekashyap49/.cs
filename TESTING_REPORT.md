@@ -1,0 +1,32 @@
+# IPA C# Regression Testing Report
+
+## Result
+
+- GitHub Actions run: [#66 — successful](https://github.com/vivekashyap49/.cs/actions/runs/50595421358)
+- Runtime: .NET 8
+- Full project build: **Passed**
+- Build warnings: **0**
+- Build errors: **0**
+- Regression scenarios: **76 passed, 0 failed**
+
+## Coverage
+
+- All **54 IPA folders available in the original Java repository** were executed through sample or edge-case inputs.
+- The alternate IPA17 implementation was tested separately.
+- The test suite includes original sample scenarios and targeted checks for no-match results, insufficient eligible records, second-highest selection, sorting, missing IDs, insufficient account balance, and dynamic transaction output.
+- IPA47 is not included because it does not exist in the original Java repository.
+- The 71 standalone Practice programs are compiled as part of the project but are not all covered by individual functional regression tests.
+
+## Known source-data qualifications
+
+- **IPA35:** The original question's sample input removes car ID 1003, while its printed sample output still includes that car. The implementation follows the written requirement: remove the requested ID and renumber the remaining cars continuously. The test uses the requirement-consistent expected output.
+- **IPA50:** The transaction timestamp is generated at runtime. Tests validate account balances, transaction code, amount, and timestamp presence rather than a fixed historical timestamp.
+
+## Re-run locally
+
+From the repository root:
+
+~~~bash
+dotnet build TCS-IPA-CSharp.csproj --configuration Release
+bash .github/scripts/run-sample-tests.sh
+~~~

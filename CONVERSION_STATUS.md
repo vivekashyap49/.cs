@@ -26,13 +26,21 @@ Targeted fixes were also made for identified issues, including:
 - IPA52: correct the second-highest-salary boundary logic and department output.
 - Practice programs: fix Java-only collection, character, array-copy, and stream API usages identified during review.
 - Practice/avg.cs: return `-1` for a missing search value and handle missing lower/upper bounds correctly.
-- IPA18: correct the VSWR setter so it accepts and assigns a value.
+- IPA18: correct the VSWR setter so it accepts and assigns a value, and sort all matching antennas correctly in ascending VSWR order.
+- IPA02: select the second-highest price for the requested brand rather than the first match.
+- IPA03: handle fewer than two non-day-scholars and restrict the second-highest selection to eligible students.
+- IPA32: read all four agencies and compare package type case-insensitively.
+- IPA33: align newspaper detail labels with the sample output.
+- IPA35: remove the requested car, return null when the ID is absent, and renumber remaining cars continuously.
+- IPA50: preserve Java-style one-decimal formatting for balances and transferred amounts.
 
 ## Validation status
 
 - A .NET 8 library project is included: TCS-IPA-CSharp.csproj.
 - A GitHub Actions build workflow is included: .github/workflows/build.yml.
-- GitHub Actions run [#53](https://github.com/vivekashyap49/.cs/actions/runs/50593674829) completed successfully on 20 December 2026 using .NET 8: **0 warnings and 0 errors**.
-- The CI workflow ran sample regression tests for IPA08, IPA10, IPA11, IPA12, IPA13 and IPA23; **all seven sample scenarios passed across six IPA solutions**.
-- The full collection compiles together, and the selected sample tests check representative object, filtering, sorting, aggregation and grade-update behaviour. The remaining IPA and standalone programs have not all been independently tested against every sample and edge case.
+- GitHub Actions run [#66](https://github.com/vivekashyap49/.cs/actions/runs/50595421358) completed successfully on 20 December 2026 using .NET 8: **0 warnings and 0 errors**.
+- The CI workflow executed **76 regression scenarios with 76 passes and 0 failures**, covering all 54 available IPA folders, including the alternate IPA17 solution, plus targeted no-match and boundary cases.
+- The 71 standalone Practice programs are included in the full-project compilation, but have not all been independently run through functional sample tests.
+- IPA35's original question has an inconsistent sample: its sample input requests removal of car ID 1003, but the printed sample output still includes that car. The C# solution and regression test follow the stated requirement (remove the requested ID and renumber the remaining cars).
+- IPA50's timestamp is generated at runtime, so the regression test checks transaction details and balance changes rather than expecting the fixed historical timestamp printed in the question.
 - The temporary CI-validation pull request #1 was closed after the workflow was moved to and verified on `main`.
