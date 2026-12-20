@@ -11,17 +11,17 @@ public class IPA24
 {
     public static void Main(string[] args) {
         Scanner sc= new Scanner();
-        Inventory[] in = new Inventory[4];
-        for (int i = 0; i < in.Length; i++) {
+        Inventory[] inventory = new Inventory[4];
+        for (int i = 0; i < inventory.Length; i++) {
             string a = sc.nextLine();
             int b = sc.nextInt();sc.nextLine();
             int c = sc.nextInt();sc.nextLine();
             int d = sc.nextInt();sc.nextLine();
 
-            in[i] = new Inventory(a, b, c, d);
+            inventory[i] = new Inventory(a, b, c, d);
         }
         int lim = sc.nextInt();
-        Inventory[] ans = Replenish(in,lim);
+        Inventory[] ans = Replenish(inventory,lim);
         if(ans!=null)
         {
             for (int i = 0; i < ans.Length; i++) {
@@ -40,14 +40,14 @@ public class IPA24
             }
         }
     }
-    public static Inventory[] Replenish(Inventory[] in, int lim)
+    public static Inventory[] Replenish(Inventory[] inventory, int lim)
     {
         Inventory[] arr = new Inventory[0];
-        for (int i = 0; i < in.Length; i++) {
-            if(lim>=in[i].getTh())
+        for (int i = 0; i < inventory.Length; i++) {
+            if(lim>=inventory[i].getTh())
             {
                 arr = JavaCompat.CopyOf(arr,arr.Length+1);
-                arr[arr.Length-1] = in[i];
+                arr[arr.Length-1] = inventory[i];
             }
         }
         if(arr.Length>0)
