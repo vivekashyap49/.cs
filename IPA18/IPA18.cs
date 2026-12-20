@@ -131,9 +131,9 @@ public class Antenna
 	{
 		return VSWR;
 	}
-	public void setVSWR()
+	public void setVSWR(double VSWR)
 	{
-		this.VSWR=VSWR;
+		this.VSWR = VSWR;
 	}
 }
 

@@ -22,7 +22,7 @@ namespace Practice_avg
  * ---------------
  * 2
  */
-public class avg 
+public class AverageBetweenLimits 
 {
     public static void Main(string[] args) {
         Scanner sc = new Scanner();

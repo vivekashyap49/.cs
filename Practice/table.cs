@@ -28,7 +28,7 @@ namespace Practice_table
 
  */
 
-public class table {
+public class MultiplicationTable {
     public static void Main(string[] args) {
         Scanner sc = new Scanner();
         int k = sc.nextInt();

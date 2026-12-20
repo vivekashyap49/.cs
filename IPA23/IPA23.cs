@@ -10,7 +10,7 @@ namespace IPA23_IPA23
 public class IPA23 {
     public static void Main(string[] args) {
         Scanner sc = new Scanner();
-        Institute[] institutes = new Institute[4];
+        Institution[] institutes = new Institution[4];
         for (int j = 0; j < institutes.Length; j++) {
             int a = sc.nextInt();sc.nextLine();
             string b = sc.nextLine();
@@ -18,7 +18,7 @@ public class IPA23 {
             int d = sc.nextInt();sc.nextLine();
             string e = sc.nextLine();
 
-            institutes[j] = new Institute(a, b, c, d, e);
+            institutes[j] = new Institution(a, b, c, d, e);
         }
         string loc = sc.nextLine();
         string n = sc.nextLine();
@@ -31,7 +31,7 @@ public class IPA23 {
         {
             Console.WriteLine("There are no cleared students in this particular location");
         }
-        Institute[] ans2 = UpdateInstitutionGrade(institutes,n);
+        Institution[] ans2 = UpdateInstitutionGrade(institutes,n);
         if(ans2!=null)
         {
             for (int i = 0; i < ans2.Length; i++) 
@@ -49,10 +49,10 @@ public class IPA23 {
         }
         else
         {
-            Console.WriteLine("No Institute is available with the specified name");
+            Console.WriteLine("No Institution is available with the specified name");
         }
     }
-    public static int FindNumClearancedByLoc(Institute[] institutes, string l)
+    public static int FindNumClearancedByLoc(Institution[] institutes, string l)
     {
         int sum = 0;
         for (int i = 0; i < institutes.Length; i++) {
@@ -63,30 +63,26 @@ public class IPA23 {
         }
         return sum;
     }
-    public static Institute[] UpdateInstitutionGrade(Institute[] institutes, string n)
+    public static Institution UpdateInstitutionGrade(Institution[] institutes, string n)
     {
-        Institute[] arr = new Institute[0];
-        for (int i = 0; i < institutes.Length; i++) {
-            if(string.Equals(institutes[i].getName(), n, StringComparison.OrdinalIgnoreCase))
+        foreach (Institution institution in institutes)
+        {
+            if (string.Equals(institution.getName(), n, StringComparison.OrdinalIgnoreCase))
             {
-                arr = JavaCompat.CopyOf(arr,arr.Length+1);
-                arr[arr.Length-1] = institutes[i];
+                double rating = institution.getPlaced() * 100.0 / institution.getClear();
+                institution.setGrade(rating >= 80 ? "A" : "B");
+                return institution;
             }
         }
-        if(arr.Length>0)
-        {
-            return arr;
-        }
-        else{
-            return null;
-        }
+
+        return null;
     }
 }
-public class Institute
+public class Institution
 {
     private int id,placed,clear;
     private string name, location, grade;
-    public Institute(int id, string name, int placed, int clear, string location) {
+    public Institution(int id, string name, int placed, int clear, string location) {
         this.id = id;
         this.clear = clear;
         this.name = name;
@@ -122,6 +118,12 @@ public class Institute
     }
     public void setLocation(string location) {
         this.location = location;
+    }
+    public string getGrade() {
+        return grade;
+    }
+    public void setGrade(string grade) {
+        this.grade = grade;
     }
 }
 

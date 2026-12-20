@@ -9,7 +9,7 @@ namespace Practice_evencheck
 /* Count number of even digit in a number
  * If the count greater than or equal to 3, then print "True" otherwise "False"
  */
-public class evencheck
+public class EvenCheck
 {
     public static void Main(string[] args) 
     {
