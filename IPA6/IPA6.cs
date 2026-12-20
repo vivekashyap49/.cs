@@ -66,7 +66,7 @@ public class IPA6 {
         }
     }
 }
-class RRT
+public class RRT
 {
     private int ticketNo, priority;
     private string raisedBy, assignedTo, project;

@@ -82,7 +82,7 @@ public class IPA3 {
         return null;
     }
 }
-class Student
+public class Student
 {
     private int rollNo;
     private string name;

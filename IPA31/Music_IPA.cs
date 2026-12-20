@@ -99,7 +99,7 @@ public class Music_IPA{
          }
      }
 }
-class Music
+public class Music
 {
     public int pNo, count;
     public string type;

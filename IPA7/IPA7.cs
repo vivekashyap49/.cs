@@ -62,7 +62,7 @@ public class IPA7 {
         }
     }
 }
-class Sim
+public class Sim
 {
     public int simId;
     public string customerName, circle;

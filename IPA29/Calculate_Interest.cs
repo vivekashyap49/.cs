@@ -32,7 +32,7 @@ public class Calculate_Interest
 		return per;
 	}
 }
-class Account
+public class Account
 {
 	public int id;
 	public double balance;

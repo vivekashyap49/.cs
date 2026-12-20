@@ -72,7 +72,7 @@ public class DocsWithOddPagesByAssId {
         }
     }
 }
-class Document
+public class Document
 {
     public int id; 
     public string title; 

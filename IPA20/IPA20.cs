@@ -93,7 +93,7 @@ public class IPA20 {
         }
     }
 }
-class Engine
+public class Engine
 {
     private int id;
     private string name;

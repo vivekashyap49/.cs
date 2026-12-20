@@ -53,7 +53,7 @@ namespace IPA8
         }
     }
 
-    class Hotel
+    public class Hotel
     {
         private int hotelId;
         private string hotelName;

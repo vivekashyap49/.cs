@@ -46,7 +46,7 @@ public class IPA28 {
         return null;
     }
 }
-class Team
+public class Team
 {
     private int tId;
     private string tName;

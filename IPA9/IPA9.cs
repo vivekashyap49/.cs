@@ -77,7 +77,7 @@ public class IPA9 {
         return null;
     }
 }
-class Book
+public class Book
 {
     private int id, pages;
     private string title, author;
