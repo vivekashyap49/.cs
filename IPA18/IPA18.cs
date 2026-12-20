@@ -68,18 +68,7 @@ public class IPA18
 				a[a.Length-1]=an[i];
 			}
 		}
-		for(int i=0; i<a.Length; i++)
-		{
-			for(int j=0; j<a.Length-i-1; j++)
-			{
-				if(a[i].getVSWR()>a[i+1].getVSWR())
-				{
-					Antenna temp = a[i];
-					a[i] = a[i+1];
-					a[i+1] = temp;
-				}		
-			}
-		}
+		Array.Sort(a, (left, right) => left.getVSWR().CompareTo(right.getVSWR()));
 		if(a.Length>0)
 		{
 			return a;
