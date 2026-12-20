@@ -16,7 +16,7 @@ public class LargestWord {
     public static void Main(string[] args){
         Scanner sc = new Scanner();
         string s = sc.nextLine();
-        string[] arr = s.split(" ");
+        string[] arr = s.Split(" ");
         string large = "";
         for (int i = 0; i < arr.Length; i++) 
         {
