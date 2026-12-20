@@ -49,8 +49,8 @@ public class MaximumPrimeInDiagMatrix
         Console.WriteLine(JavaCompat.JoinArray(dia2));
 
         int[] result = new int[dia1.Length+dia2.Length];
-        System.arraycopy(dia1,0,result,0,dia1.Length);
-        System.arraycopy(dia2, 0, result, dia1.Length, dia2.Length);
+        Array.Copy(dia1, 0, result, 0, dia1.Length);
+        Array.Copy(dia2, 0, result, dia1.Length, dia2.Length);
         Console.WriteLine(JavaCompat.JoinArray(result));
         int[] prime = new int[0];
         for(i=0; i<result.Length; i++)
