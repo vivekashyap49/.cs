@@ -54,10 +54,10 @@ public class IPA12 {
 }
 public class Medicine
 {
-    public string name;
-    public string batch;
-    public string disease;
-    public int price;
+    private string name;
+    private string batch;
+    private string disease;
+    private int price;
 
     public Medicine(string name, string batch, string disease, int price)
     {

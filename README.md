@@ -31,7 +31,7 @@ This repository contains C# conversions of the Java source files from [Arijit-SE
 | 14 | [C# solution](IPA14/IPA14.cs) | [Question reference](IPA14/IPA14.txt) |
 | 15 | [C# solution](IPA15/IPA15.cs) | [Question reference](IPA15/IPA15.txt) |
 | 16 | [C# solution](IPA16/IPA16.cs) | [Question reference](IPA16/IPA16.txt) |
-| 17 | [C# solution](IPA17/IPA17.cs + alternate) | [Question reference](IPA17/IPA17.txt) |
+| 17 | [C# solution](IPA17/IPA17.cs) + [alternate solution](IPA17/IPA17_AnotherSolution.cs) | [Question reference](IPA17/IPA17.txt) |
 | 18 | [C# solution](IPA18/IPA18.cs) | [Question reference](IPA18/IPA18.txt) |
 | 19 | [C# solution](IPA19/IPA19.cs) | [Question reference](IPA19/IPA19.txt) |
 | 20 | [C# solution](IPA20/IPA20.cs) | [Question reference](IPA20/IPA20.txt) |
@@ -66,12 +66,12 @@ This repository contains C# conversions of the Java source files from [Arijit-SE
 | 50 | [C# solution](IPA50/Answer.cs) | [Question reference](IPA50/Question.txt) |
 | 51 | [C# solution](IPA51/Answer.cs) | [Question reference](IPA51/Question.txt) |
 | 52 | [C# solution](IPA52/Solution.cs) | [Question reference](IPA52/Question.txt) |
-| 53 | [C# solution](IPA53/Solution.cs) | [Question reference](IPA53/IPA53.txt) |
+| 53 | [C# solution](IPA53/Solution.cs) | [Question reference](IPA53/Question.txt) |
 | 54 | [C# solution](IPA54/Solution.cs) | [Question reference](IPA54/Question.txt) |
 | 55 | [C# solution](IPA55/Solution.cs) | [Question reference](IPA55/Question.txt) |
 | 47 | Not present in source repository | — |
 
-IPA17 also includes [an alternate Java solution converted to C#](IPA17/IPA17_AnotherSolution.cs).
+IPA17 also includes [an alternate solution converted from Java to C#](IPA17/IPA17_AnotherSolution.cs).
 
 ## Standalone practice programs
 
@@ -100,7 +100,7 @@ Run one solution at a time because each file has its own entry point and model c
 
 ## Conversion and validation notes
 
-See [CONVERSION_STATUS.md](CONVERSION_STATUS.md). The C# files are first-pass language conversions with targeted corrections for identified Java-to-C# incompatibilities and several question/answer mismatches. The complete .NET 8 project now builds successfully in GitHub Actions (run 46: 0 errors and 6 warnings). This confirms project-wide compilation, but does not certify every algorithm against every sample input; test individual solutions with their original sample data.
+See [CONVERSION_STATUS.md](CONVERSION_STATUS.md). The C# files are first-pass language conversions with targeted corrections for identified Java-to-C# incompatibilities and several question/answer mismatches. The complete .NET 8 project builds successfully in GitHub Actions. The workflow also runs sample regression tests for IPA10, IPA11, IPA12, IPA13 and IPA23. Compilation and these sample tests do not certify every algorithm against every possible input; use the original question examples and edge cases when practising.
 
 ## Source attribution
 
