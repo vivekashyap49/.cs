@@ -38,12 +38,13 @@ public class AverageBetweenLimits
         int lowerIndex = index(arr, low);
         
         int upperIndex = index(arr, up);
-        if(upperIndex==0)
+        if(lowerIndex < 0 || upperIndex < 0)
         {
             Console.WriteLine("Index not found");
+            return;
         }
         int sum=0, count=0;
-        if(upperIndex>0 && lowerIndex+1<upperIndex)
+        if(lowerIndex+1<upperIndex)
         {
             for(int i=lowerIndex+1; i<upperIndex; i++)
             {

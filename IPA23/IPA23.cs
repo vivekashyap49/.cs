@@ -31,21 +31,10 @@ public class IPA23 {
         {
             Console.WriteLine("There are no cleared students in this particular location");
         }
-        Institution[] ans2 = UpdateInstitutionGrade(institutes,n);
-        if(ans2!=null)
+        Institution ans2 = UpdateInstitutionGrade(institutes,n);
+        if(ans2 != null)
         {
-            for (int i = 0; i < ans2.Length; i++) 
-            {
-                double rating = ans2[i].getPlaced()*100/ans2[i].getClear();
-                if(rating>=80)
-                {
-                    Console.WriteLine(ans2[i].getName()+"::A");
-                }
-                else
-                {
-                    Console.WriteLine(ans2[i].getName()+"::B");
-                }
-            }
+            Console.WriteLine(ans2.getName() + "::" + ans2.getGrade());
         }
         else
         {
