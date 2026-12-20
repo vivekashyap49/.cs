@@ -35,7 +35,7 @@ public class RepeatString
         string sign = "";
         for (int i = 0; i < s.Length; i++) 
         {
-            if(char.isAlphabetic(s[i])==true)
+            if(char.IsLetter(s[i])==true)
             {
                 ch = ch + s[i];
                 if(num!="")
