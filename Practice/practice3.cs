@@ -41,7 +41,7 @@ public class practice3
             Console.Write(rem[i]+" ");
         }
         Console.Write("\nMaximum number of guests on cruise at an instance : ");
-        int k = Arrays.stream(rem).max().getAsInt();
+        int k = rem.Max();
         Console.WriteLine(k);
 
     }
