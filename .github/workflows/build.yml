@@ -1,4 +1,5 @@
 name: Build C# conversions
+# Build validation after C# syntax fixes
 
 on:
   push:
