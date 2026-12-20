@@ -14,7 +14,7 @@ public class UniqueCharacters {
          input = input.ToLowerInvariant();
          string temp = "";
          for(int i =0;i<input.Length;i++){
-             if(!temp.Contains(char.toString(input[i]))){
+             if(!temp.Contains(char.ToString(input[i]))){
                  temp = temp+input[i];
              }
          }
