@@ -65,7 +65,7 @@ public class AverageBetweenLimits
                 return i;
             }
         }
-        return 0;
+        return -1;
     }
 }
 
