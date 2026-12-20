@@ -24,7 +24,7 @@ public class Answer
         }
         bool s = sc.nextBoolean();sc.nextLine();
         string t = sc.nextLine();
-        Bill ans1[] = findBillWithMaxBillAmountBasedOnStatus(bill,s);
+        Bill[] ans1 = findBillWithMaxBillAmountBasedOnStatus(bill,s);
         if(ans1!=null)
         {
             for (int i = 0; i < ans1.Length; i++) {
