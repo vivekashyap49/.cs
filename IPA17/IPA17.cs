@@ -89,7 +89,7 @@ public class IPA17
         }
     }
 }
-class Stu
+public class Stu
 {
     private int roll;
     private string name;

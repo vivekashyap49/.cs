@@ -49,7 +49,7 @@ public class SortBookByPrice {
         return b;
     }
 }
-class Book
+public class Book
 {
     public int id;
     public string title, author;

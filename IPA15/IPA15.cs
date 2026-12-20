@@ -63,7 +63,7 @@ public class IPA15 {
         return 0;
     }
 }
-class Phone
+public class Phone
 {
     public int id,price;
     public string os,brand;

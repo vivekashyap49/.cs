@@ -47,7 +47,7 @@ public class IPA14 {
     }
 }
 
-class Movie
+public class Movie
 {
     public string mname, company, genre;
     public int budget;

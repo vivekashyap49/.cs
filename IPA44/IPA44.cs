@@ -60,7 +60,7 @@ public class IPA44 {
         return null;
     }
 }
-class Rectangle
+public class Rectangle
 {
     private double l;
     private double b;

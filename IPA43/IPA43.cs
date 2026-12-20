@@ -80,7 +80,7 @@ public class IPA43 {
         return null;
     }
 }
-class Student
+public class Student
 {
     public string n, r;
     public int a;

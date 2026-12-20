@@ -71,7 +71,7 @@ namespace IPA41
         }
     }
 
-    class BankAccount
+    public class BankAccount
     {
         private int accountNumber;
         private string accountHolderName;

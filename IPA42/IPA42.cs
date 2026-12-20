@@ -91,7 +91,7 @@ public class IPA42 {
         return null;
     }
 }
-class Person
+public class Person
 {
     public string fn, ln;
     public int age;
@@ -127,7 +127,7 @@ class Person
         this.gen = gen;
     }   
 }
-class Student : Person
+public class Student : Person
 {
     public string roll, course;
     public int sem;
@@ -164,7 +164,7 @@ class Student : Person
         this.gpa = gpa;
     }
 }
-class Faculty : Person
+public class Faculty : Person
 {
     public string id, dept, des;
     public double sal;

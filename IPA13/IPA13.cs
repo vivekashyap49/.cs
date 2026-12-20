@@ -57,7 +57,7 @@ namespace IPA13
         }
     }
 
-    class AutonomousCar
+    public class AutonomousCar
     {
         private int carId;
         private string brand;

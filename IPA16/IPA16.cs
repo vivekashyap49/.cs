@@ -100,7 +100,7 @@ public class IPA16
         }
     }
 }
-class NavalVessel
+public class NavalVessel
 {
     public int id, plan, comp;
     public string name, purpose;
