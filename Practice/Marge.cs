@@ -23,9 +23,9 @@ public class Marge_Two_String
         Scanner sc = new Scanner();
 
         string p1 = sc.nextLine();
-        string[] s1 = p1.split(",");
+        string[] s1 = p1.Split(",");
         string p2 = sc.nextLine();
-        string[] s2 = p2.split(",");
+        string[] s2 = p2.Split(",");
         for(int i=0 ;i<s2.Length; i++)
         {
             s1 = JavaCompat.CopyOf(s1,s1.Length+1);
