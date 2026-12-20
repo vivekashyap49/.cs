@@ -57,7 +57,7 @@ public class IPA21
 	}
 }
 
-class Fruits
+public class Fruits
 {
 	private int id;
 	private string name;

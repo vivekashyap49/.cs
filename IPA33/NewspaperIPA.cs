@@ -76,7 +76,7 @@ public class NewspaperIPA {
         return null;
     }
 }
-class Newspaper{
+public class Newspaper{
     public int regNo;
     public string name;
     public int publicationYear;

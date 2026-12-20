@@ -65,7 +65,7 @@ public class MyClass {
         return null;
     }
 }
-class TravelAgencies
+public class TravelAgencies
 {
     public int regno;
     public string agencyName;

@@ -98,7 +98,7 @@ public class Solution
         return count;
     }
 }
-class Employee
+public class Employee
 {
     private int id;
     private string name;

@@ -68,7 +68,7 @@ public class PlayerDetails
         }
     }
 }
-class Player3
+public class Player3
 {
     private int id;
     private string name;

@@ -51,7 +51,7 @@ public class RemoveCar {
         }
     }
 }
-class Car
+public class Car
 {
     private int id;
     private string name;

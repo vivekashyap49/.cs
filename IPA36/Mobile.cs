@@ -98,18 +98,18 @@ public class Mobile {
         return null;
     } 
 }
-class MobileDetails
+public class MobileDetails
 {
     private int id;
     private int price;
     private string brand;
-    private bool isFlagShip;
+    private bool flagShip;
     
     public MobileDetails(int id, int price, string brand, bool isFlagShip) {
         this.id = id;
         this.price = price;
         this.brand = brand;
-        this.isFlagShip = isFlagShip;
+        this.flagShip = isFlagShip;
     }
     public int getId() {
         return id;
@@ -130,10 +130,10 @@ class MobileDetails
         this.brand = brand;
     }
     public bool isFlagShip() {
-        return isFlagShip;
+        return flagShip;
     }
     public void setFlagShip(bool isFlagShip) {
-        this.isFlagShip = isFlagShip;
+        this.flagShip = isFlagShip;
     }
     
 }
