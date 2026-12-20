@@ -1,0 +1,3 @@
+Original question statement: https://github.com/Arijit-SE/Java-Solutions-TCS-IPA-Questions/blob/main/IPA40/IPA40.txt
+
+The original repository does not provide a reuse licence; consult the linked source for the full wording.
