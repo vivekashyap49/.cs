@@ -22,7 +22,7 @@ public class RemoveLetter
         Scanner sc = new Scanner();
         string str = sc.nextLine();
         string ch = sc.nextLine();
-        string s = str.replace(ch,"");
+        string s = str.Replace(ch,"");
         Console.WriteLine(s);
     }
 }
