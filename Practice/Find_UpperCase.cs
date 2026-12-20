@@ -14,7 +14,7 @@ capital letter: "The", "Brown", and "Fox". */
 public class Find_UpperCase {
     public static void Main(string[] args) {
         Scanner sc = new Scanner();
-        string[] s = sc.nextLine().split(" ");
+        string[] s = sc.nextLine().Split(" ");
         Console.WriteLine("The words starts with capital letter: ");
         for (int i = 0; i < s.Length; i++) {
             if(s[i][0]>='A' && s[i][0]<='Z')
