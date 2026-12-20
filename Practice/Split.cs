@@ -52,7 +52,7 @@ public class Split {
     }
     public static string[] ExtractElement(string data)
     {
-        string[] num = data.split("-");   
+        string[] num = data.Split("-");   
         if(num.Length==5)
         {
             return num;
