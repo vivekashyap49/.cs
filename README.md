@@ -100,7 +100,7 @@ Run one solution at a time because each file has its own entry point and model c
 
 ## Conversion and validation notes
 
-See [CONVERSION_STATUS.md](CONVERSION_STATUS.md). The C# files are first-pass language conversions with targeted corrections for identified Java-to-C# incompatibilities and several question/answer mismatches. The latest GitHub Actions run [#53](https://github.com/vivekashyap49/.cs/actions/runs/50593674829) passed: .NET 8 build with 0 warnings and 0 errors, plus sample regression tests for IPA10, IPA11, IPA12, IPA13 and IPA23. These selected tests do not certify every algorithm against every possible input; use the original question examples and edge cases when practising.
+See [CONVERSION_STATUS.md](CONVERSION_STATUS.md). The C# files are first-pass language conversions with targeted corrections for identified Java-to-C# incompatibilities and several question/answer mismatches. The latest GitHub Actions run [#53](https://github.com/vivekashyap49/.cs/actions/runs/50593674829) passed: .NET 8 build with 0 warnings and 0 errors, plus sample regression tests for IPA08, IPA10, IPA11, IPA12, IPA13 and IPA23. These selected tests do not certify every algorithm against every possible input; use the original question examples and edge cases when practising.
 
 ## Source attribution
 
