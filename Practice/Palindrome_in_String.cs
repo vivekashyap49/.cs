@@ -54,7 +54,7 @@ public class Palindrome_in_String
     }
     public static string[] findPalindrome(string s)
     {
-        string[] arr = s.split(" ");
+        string[] arr = s.Split(" ");
         string[] pal = new string[0];
         for (int i = 0; i < arr.Length; i++) {
             if(isPalindrome(arr[i]))
