@@ -86,7 +86,7 @@ public class IPA37 {
     }
 }
 
-class Song
+public class Song
 {
     public int id;
     public string title;

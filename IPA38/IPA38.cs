@@ -75,7 +75,7 @@ public class IPA38 {
         }
     }
 }
-class HeadSets
+public class HeadSets
 {
     private string hname;
     private string brand;

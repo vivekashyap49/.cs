@@ -52,7 +52,7 @@ public class IPA12 {
         }
     }
 }
-class Medicine
+public class Medicine
 {
     public string name;
     public string batch;

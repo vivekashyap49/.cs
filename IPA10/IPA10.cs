@@ -69,7 +69,7 @@ namespace IPA10
         }
     }
 
-    class Employee
+    public class Employee
     {
         private int employeeId;
         private string name;

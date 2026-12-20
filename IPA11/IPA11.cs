@@ -53,7 +53,7 @@ namespace IPA11
         }
     }
 
-    class Player
+    public class Player
     {
         private int playerId;
         private string skill;

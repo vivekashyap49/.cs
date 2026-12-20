@@ -83,7 +83,7 @@ public class IPA4 {
         return null;
     }
 }
-class College
+public class College
 {
     public int id, contactNo, pin;
     public string name, address;

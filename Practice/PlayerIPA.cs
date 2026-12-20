@@ -85,7 +85,7 @@ public class PlayerIPA {
         }
     }
 }
-class Player
+public class Player
 {
     private int id, runs;
     private string name, pType, mType;

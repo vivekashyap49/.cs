@@ -75,7 +75,7 @@ public class IPA40 {
         return null;
     }
 }
-class Car
+public class Car
 {
     private string make;
     private string model;

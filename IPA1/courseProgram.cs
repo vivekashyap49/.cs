@@ -106,7 +106,7 @@ public class courseProgram
 		}
 	}
 }
-class Course
+public class Course
 {
 	private int cid, quiz, handson;
 	private string cname, cadmin;

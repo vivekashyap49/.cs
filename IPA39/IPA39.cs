@@ -53,7 +53,7 @@ public class IPA39 {
         return null;
     }
 }
-class Veg
+public class Veg
 {
     private int id;
     private string name;
