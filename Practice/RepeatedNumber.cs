@@ -13,7 +13,7 @@ public class RepeatedNumber {
         string s = sc.nextLine();
         for (int i = 0; i < s.Length; i++) 
         {
-            if(char.isAlphabetic(s[i]))
+            if(char.IsLetter(s[i]))
             {
                 Console.Write(s[i]);
             }
