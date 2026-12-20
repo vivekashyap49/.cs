@@ -45,7 +45,7 @@ public class IPA17_AnotherSolution
         Stud[] arr = new Stud[0];
         for (int i = 0; i < s.Length; i++) 
         {
-            string[] month = s[i].getDate().split("/");
+            string[] month = s[i].getDate().Split("/");
             if(s[i].getGrade()==g && int.Parse(month[1])==m)
             {
                 arr = JavaCompat.CopyOf(arr,arr.Length+1);
