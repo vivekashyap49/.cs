@@ -45,8 +45,8 @@ namespace IPA50
 
                 Console.WriteLine();
                 Console.WriteLine("After Transfer:");
-                Console.WriteLine("Account 1: " + from.AccountHolderName + " - " + from.AccountNumber + " - " + from.Balance);
-                Console.WriteLine("Account 2: " + to.AccountHolderName + " - " + to.AccountNumber + " - " + to.Balance);
+                Console.WriteLine("Account 1: " + from.AccountHolderName + " - " + from.AccountNumber + " - " + FormatAmount(from.Balance));
+                Console.WriteLine("Account 2: " + to.AccountHolderName + " - " + to.AccountNumber + " - " + FormatAmount(to.Balance));
 
                 Console.WriteLine();
                 Console.WriteLine("Transaction Details:");

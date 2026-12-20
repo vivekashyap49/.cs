@@ -1761,6 +1761,96 @@ JKL
 3 star
 INPUT
 
+
+# Additional edge-case checks
+run_input_sample "IPA02 single matching brand" "IPA02/footwearProgram.cs" $'3\nBrand not available' <<'INPUT'
+100
+BrandX
+TypeA
+1000
+101
+BrandY
+TypeB
+900
+102
+BrandX
+TypeA
+800
+103
+BrandZ
+TypeA
+700
+104
+BrandQ
+TypeC
+600
+TypeA
+BrandQ
+INPUT
+
+run_input_sample "IPA03 only one non-day-scholar" "IPA03/IPA3.cs" $'3\nThere are no student from non day scholar' <<'INPUT'
+1001
+A
+IT
+90
+true
+1002
+B
+IT
+70
+false
+1003
+C
+ECE
+85
+true
+1004
+D
+EEE
+90
+true
+INPUT
+
+run_input_sample "IPA18 sort all matching antennas" "IPA18/IPA18.cs" $'333\nTeju\nHema\nSai\nKavya' <<'INPUT'
+111
+Reconfigurable
+Hema
+0.4
+222
+Wearable
+Kavya
+0.9
+333
+Microstrip
+Teju
+0.3
+444
+Dielectric
+Sai
+0.65
+Microstrip
+1.0
+INPUT
+
+run_input_sample "IPA35 requested car ID absent" "IPA35/RemoveCar.cs" $'There are no car with given id' <<'INPUT'
+1001
+Maruti
+Diesel
+1002
+Kia
+Petro
+1003
+Hyundai
+Diesel
+1004
+Taxi
+Petrol
+1005
+Truck
+Diesel
+9999
+INPUT
+
 echo "========================================"
 echo "IPA sample regression summary: $PASS_COUNT passed, $FAIL_COUNT failed"
 if [[ "$FAIL_COUNT" -gt 0 ]]; then

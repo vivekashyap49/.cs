@@ -34,14 +34,18 @@ public class RemoveCar {
     public static Car[] RemoveAndRearrange(Car[] c, int id)
     {
         Car[] arr = new Car[0];
+        bool removed = false;
         for (int i = 0; i < c.Length; i++) {
-            if(c[i].getId()!=id)
+            if(c[i].getId() == id)
             {
-                arr = JavaCompat.CopyOf(arr, arr.Length+1);
-                arr[arr.Length-1] = c[i];
-            }  
+                removed = true;
+                continue;
+            }
+
+            arr = JavaCompat.CopyOf(arr, arr.Length+1);
+            arr[arr.Length-1] = c[i];
         }
-        if(arr.Length == 0)
+        if(!removed || arr.Length == 0)
         {
             return null;
         }
