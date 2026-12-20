@@ -11,18 +11,18 @@ public class IPA22
 {
     public static void Main(string[] args) {
         Scanner sc = new Scanner();
-        Associate[] as = new Associate[5];
-        for (int i = 0; i < as.Length; i++)
+        Associate[] associateArray = new Associate[5];
+        for (int i = 0; i < associateArray.Length; i++)
         {
             int a = sc.nextInt();sc.nextLine();
             string b = sc.nextLine();
             string c = sc.nextLine();
             int d = sc.nextInt();sc.nextLine();
 
-            as[i] = new Associate(a, b, c, d);
+            associateArray[i] = new Associate(a, b, c, d);
         }
         string st = sc.nextLine();
-        Associate[] ans = associatesForGivenTechnology(as,st);
+        Associate[] ans = associatesForGivenTechnology(associateArray,st);
         if(ans!=null)
         {
             for (int i = 0; i < ans.Length; i++) {
