@@ -22,12 +22,12 @@ public class LastChar {
         {
             if(s[i]==' ')
             {
-                if(char.isAlphabetic(s[i-1]))
+                if(char.IsLetter(s[i-1]))
                 {
                     ans = ans+s[i-1];
                 }
             }
-            else if(i==s.Length-1 && char.isAlphabetic(s[i]))
+            else if(i==s.Length-1 && char.IsLetter(s[i]))
             {
                 ans = ans+s[i];
             }
