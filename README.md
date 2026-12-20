@@ -1,26 +1,107 @@
 # TCS IPA Questions — C# Solutions
 
-C# adaptation of the public [Java-Solutions-TCS-IPA-Questions](https://github.com/Arijit-SE/Java-Solutions-TCS-IPA-Questions) repository.
+This repository contains C# conversions of the Java source files from [Arijit-SE/Java-Solutions-TCS-IPA-Questions](https://github.com/Arijit-SE/Java-Solutions-TCS-IPA-Questions).
 
-## Layout
+## Repository contents
 
-- `IPA1/` through the available IPA folders: original question statements (`.txt`) and C# solutions (`.cs`).
-- `Practice/`: standalone Java practice programs converted to C#.
+- **126 C# files**: one corresponding C# file for each Java source file found in the source repository.
+- **54 available IPA folders**: IPA1–IPA46 and IPA48–IPA55. IPA47 does not exist in the source repository.
+- **71 standalone practice programs**: stored under [Practice/](Practice/).
+- **Question references**: the .txt files link to the matching original question text in the source repository.
 
-## Conversion policy
+> The source repository does not include a visible reuse licence. To avoid republishing its question statements verbatim, this repository stores links to the original question text rather than full copies. The original Java repository is left unchanged.
 
-- Preserve original question wording, sample inputs, and sample outputs in question files.
-- Convert each Java source file to a corresponding C# source file.
-- Keep IPA numbering and original folder organization. IPA47 is not present in the source repository.
-- Follow the question's specified method signatures, return types, comparison rules, and output format. Where the Java reference code contradicts its question, prefer the question and document the correction.
-- Use beginner-friendly C# syntax suitable for TCS ILP practice.
+## IPA index
 
-## Run a solution
+| IPA | C# solution | Original question |
+|---:|---|---|
+| 1 | [C# solution](IPA1/courseProgram.cs) | [Question reference](IPA1/courseProgram.txt) |
+| 2 | [C# solution](IPA2/footwearProgram.cs) | [Question reference](IPA2/Footwear.txt) |
+| 3 | [C# solution](IPA3/IPA3.cs) | [Question reference](IPA3/IPA3.txt) |
+| 4 | [C# solution](IPA4/IPA4.cs) | [Question reference](IPA4/IPA4.txt) |
+| 5 | [C# solution](IPA5/IPA5.cs) | [Question reference](IPA5/IPA5.txt) |
+| 6 | [C# solution](IPA6/IPA6.cs) | [Question reference](IPA6/IPA6.txt) |
+| 7 | [C# solution](IPA7/IPA7.cs) | [Question reference](IPA7/IPA7.txt) |
+| 8 | [C# solution](IPA8/IPA8.cs) | [Question reference](IPA8/IPA8.txt) |
+| 9 | [C# solution](IPA9/IPA9.cs) | [Question reference](IPA9/IPA9.txt) |
+| 10 | [C# solution](IPA10/IPA10.cs) | [Question reference](IPA10/IPA10.txt) |
+| 11 | [C# solution](IPA11/IPA11.cs) | [Question reference](IPA11/IPA11.txt) |
+| 12 | [C# solution](IPA12/IPA12.cs) | [Question reference](IPA12/IPA12.txt) |
+| 13 | [C# solution](IPA13/IPA13.cs) | [Question reference](IPA13/IPA13.txt) |
+| 14 | [C# solution](IPA14/IPA14.cs) | [Question reference](IPA14/IPA14.txt) |
+| 15 | [C# solution](IPA15/IPA15.cs) | [Question reference](IPA15/IPA15.txt) |
+| 16 | [C# solution](IPA16/IPA16.cs) | [Question reference](IPA16/IPA16.txt) |
+| 17 | [C# solution](IPA17/IPA17.cs + alternate) | [Question reference](IPA17/IPA17.txt) |
+| 18 | [C# solution](IPA18/IPA18.cs) | [Question reference](IPA18/IPA18.txt) |
+| 19 | [C# solution](IPA19/IPA19.cs) | [Question reference](IPA19/IPA19.txt) |
+| 20 | [C# solution](IPA20/IPA20.cs) | [Question reference](IPA20/IPA20.txt) |
+| 21 | [C# solution](IPA21/IPA21.cs) | [Question reference](IPA21/IPA21.txt) |
+| 22 | [C# solution](IPA22/IPA22.cs) | [Question reference](IPA22/IPA22.txt) |
+| 23 | [C# solution](IPA23/IPA23.cs) | [Question reference](IPA23/IPA23.txt) |
+| 24 | [C# solution](IPA24/IPA24.cs) | [Question reference](IPA24/IPA24.txt) |
+| 25 | [C# solution](IPA25/IPA25.cs) | [Question reference](IPA25/IPA25.txt) |
+| 26 | [C# solution](IPA26/IPA26.cs) | [Question reference](IPA26/IPA26.txt) |
+| 27 | [C# solution](IPA27/IPA27.cs) | [Question reference](IPA27/IPA27.txt) |
+| 28 | [C# solution](IPA28/IPA28.cs) | [Question reference](IPA28/IPA28.txt) |
+| 29 | [C# solution](IPA29/Calculate_Interest.cs) | [Question reference](IPA29/Question_Calculate_Interest.txt) |
+| 30 | [C# solution](IPA30/DocsWithOddPagesByAssId.cs) | [Question reference](IPA30/DocsWithOddPages.txt) |
+| 31 | [C# solution](IPA31/Music_IPA.cs) | [Question reference](IPA31/Music_IPA.txt) |
+| 32 | [C# solution](IPA32/MyClass.cs) | [Question reference](IPA32/MyClass.txt) |
+| 33 | [C# solution](IPA33/NewspaperIPA.cs) | [Question reference](IPA33/NewspaperIPA.txt) |
+| 34 | [C# solution](IPA34/PlayerDetails.cs) | [Question reference](IPA34/PlayerDetails.txt) |
+| 35 | [C# solution](IPA35/RemoveCar.cs) | [Question reference](IPA35/RemoveCar.txt) |
+| 36 | [C# solution](IPA36/Mobile.cs) | [Question reference](IPA36/Mobile.txt) |
+| 37 | [C# solution](IPA37/IPA37.cs) | [Question reference](IPA37/IPA37.txt) |
+| 38 | [C# solution](IPA38/IPA38.cs) | [Question reference](IPA38/IPA38.txt) |
+| 39 | [C# solution](IPA39/IPA39.cs) | [Question reference](IPA39/IPA39.txt) |
+| 40 | [C# solution](IPA40/IPA40.cs) | [Question reference](IPA40/IPA40.txt) |
+| 41 | [C# solution](IPA41/IPA41.cs) | [Question reference](IPA41/IPA41.txt) |
+| 42 | [C# solution](IPA42/IPA42.cs) | [Question reference](IPA42/IPA42.txt) |
+| 43 | [C# solution](IPA43/IPA43.cs) | [Question reference](IPA43/IPA43.txt) |
+| 44 | [C# solution](IPA44/IPA44.cs) | [Question reference](IPA44/IPA44.txt) |
+| 45 | [C# solution](IPA45/Solution.cs) | [Question reference](IPA45/Question.txt) |
+| 46 | [C# solution](IPA46/Answer.cs) | [Question reference](IPA46/Question.txt) |
+| 48 | [C# solution](IPA48/IPA48.cs) | [Question reference](IPA48/IPA48.txt) |
+| 49 | [C# solution](IPA49/Answer.cs) | [Question reference](IPA49/Question.txt) |
+| 50 | [C# solution](IPA50/Answer.cs) | [Question reference](IPA50/Question.txt) |
+| 51 | [C# solution](IPA51/Answer.cs) | [Question reference](IPA51/Question.txt) |
+| 52 | [C# solution](IPA52/Solution.cs) | [Question reference](IPA52/Question.txt) |
+| 53 | [C# solution](IPA53/Solution.cs) | [Question reference](IPA53/IPA53.txt) |
+| 54 | [C# solution](IPA54/Solution.cs) | [Question reference](IPA54/Question.txt) |
+| 55 | [C# solution](IPA55/Solution.cs) | [Question reference](IPA55/Question.txt) |
+| 47 | Not present in source repository | — |
 
-Each solution is a standalone console program. Open the relevant `.cs` file in a C# console project and run it. Since many files define their own `Main` and model classes, run one solution at a time.
+IPA17 also includes [an alternate Java solution converted to C#](IPA17/IPA17_AnotherSolution.cs).
+
+## Standalone practice programs
+
+The converted standalone programs are grouped in [Practice/](Practice/). The folder includes the 71 Java practice files found outside the IPA folders.
+
+## Build and run
+
+### Build all converted files together
+
+The project compiles the files as a library so that their separate Main methods do not conflict:
+
+~~~bash
+dotnet build TCS-IPA-CSharp.csproj
+~~~
+
+### Run one IPA solution
+
+Each IPA file is a standalone console solution. To run one file, create a console project, replace its generated Program.cs with the selected .cs file, then run:
+
+~~~bash
+dotnet new console -n IpaPractice
+dotnet run --project IpaPractice
+~~~
+
+Run one solution at a time because each file has its own entry point and model classes.
+
+## Conversion and validation notes
+
+See [CONVERSION_STATUS.md](CONVERSION_STATUS.md). The C# files are first-pass language conversions with targeted corrections for identified Java-to-C# incompatibilities and several question/answer mismatches. Not every program has yet been independently compiled and checked against every sample input.
 
 ## Source attribution
 
-Original Java source and question statements: [Arijit-SE/Java-Solutions-TCS-IPA-Questions](https://github.com/Arijit-SE/Java-Solutions-TCS-IPA-Questions). Refer to the source repository's license and attribution terms.
-
-> Conversion and validation status is tracked in `CONVERSION_STATUS.md`.
+Original source: [Arijit-SE/Java-Solutions-TCS-IPA-Questions](https://github.com/Arijit-SE/Java-Solutions-TCS-IPA-Questions).
