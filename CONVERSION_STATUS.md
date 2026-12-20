@@ -7,7 +7,7 @@
 - IPA Java source files converted: **55** (including the alternate IPA17 solution)
 - Standalone Java practice programs converted: **71**
 - Original question text files found: **56**
-- IPA folders available in source: **IPA1–IPA46 and IPA48–IPA55**; IPA47 is absent.
+- IPA folders available in source: **IPA01–IPA09, IPA10–IPA46 and IPA48–IPA55**; IPA47 is absent.
 
 ## Question references and licensing
 

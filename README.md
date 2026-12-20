@@ -5,7 +5,7 @@ This repository contains C# conversions of the Java source files from [Arijit-SE
 ## Repository contents
 
 - **126 C# files**: one corresponding C# file for each Java source file found in the source repository.
-- **54 available IPA folders**: IPA1–IPA46 and IPA48–IPA55. IPA47 does not exist in the source repository.
+- **54 available IPA folders**: IPA01–IPA09, IPA10–IPA46 and IPA48–IPA55. IPA47 does not exist in the source repository.
 - **71 standalone practice programs**: stored under [Practice/](Practice/).
 - **Question references**: the .txt files link to the matching original question text in the source repository.
 
@@ -15,15 +15,15 @@ This repository contains C# conversions of the Java source files from [Arijit-SE
 
 | IPA | C# solution | Original question |
 |---:|---|---|
-| 1 | [C# solution](IPA1/courseProgram.cs) | [Question reference](IPA1/courseProgram.txt) |
-| 2 | [C# solution](IPA2/footwearProgram.cs) | [Question reference](IPA2/Footwear.txt) |
-| 3 | [C# solution](IPA3/IPA3.cs) | [Question reference](IPA3/IPA3.txt) |
-| 4 | [C# solution](IPA4/IPA4.cs) | [Question reference](IPA4/IPA4.txt) |
-| 5 | [C# solution](IPA5/IPA5.cs) | [Question reference](IPA5/IPA5.txt) |
-| 6 | [C# solution](IPA6/IPA6.cs) | [Question reference](IPA6/IPA6.txt) |
-| 7 | [C# solution](IPA7/IPA7.cs) | [Question reference](IPA7/IPA7.txt) |
-| 8 | [C# solution](IPA8/IPA8.cs) | [Question reference](IPA8/IPA8.txt) |
-| 9 | [C# solution](IPA9/IPA9.cs) | [Question reference](IPA9/IPA9.txt) |
+| 01 | [C# solution](IPA01/courseProgram.cs) | [Question reference](IPA01/courseProgram.txt) |
+| 02 | [C# solution](IPA02/footwearProgram.cs) | [Question reference](IPA02/Footwear.txt) |
+| 03 | [C# solution](IPA03/IPA3.cs) | [Question reference](IPA03/IPA3.txt) |
+| 04 | [C# solution](IPA04/IPA4.cs) | [Question reference](IPA04/IPA4.txt) |
+| 05 | [C# solution](IPA05/IPA5.cs) | [Question reference](IPA05/IPA5.txt) |
+| 06 | [C# solution](IPA06/IPA6.cs) | [Question reference](IPA06/IPA6.txt) |
+| 07 | [C# solution](IPA07/IPA7.cs) | [Question reference](IPA07/IPA7.txt) |
+| 08 | [C# solution](IPA08/IPA8.cs) | [Question reference](IPA08/IPA8.txt) |
+| 09 | [C# solution](IPA09/IPA9.cs) | [Question reference](IPA09/IPA9.txt) |
 | 10 | [C# solution](IPA10/IPA10.cs) | [Question reference](IPA10/IPA10.txt) |
 | 11 | [C# solution](IPA11/IPA11.cs) | [Question reference](IPA11/IPA11.txt) |
 | 12 | [C# solution](IPA12/IPA12.cs) | [Question reference](IPA12/IPA12.txt) |
