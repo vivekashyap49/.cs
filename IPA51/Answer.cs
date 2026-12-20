@@ -50,7 +50,7 @@ public class Answer {
         return 0;
     }
 }
-class Beach
+public class Beach
 {
     private int id;
     private string name;

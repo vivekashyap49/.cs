@@ -51,7 +51,7 @@ namespace Practice_FootwearSecondHighest
         }
     }
 
-    class Footwear
+    public class Footwear
     {
         private int id;
         private string name;

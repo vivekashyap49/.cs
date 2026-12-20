@@ -51,7 +51,7 @@ public class IPA22
     }
 }
 
-class Associate
+public class Associate
 {
     private int id;
     private string name;

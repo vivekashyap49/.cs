@@ -90,7 +90,7 @@ public class Answer
         return c;
     }
 }
-class Bill
+public class Bill
 {
     public int billNo;
     public string name;

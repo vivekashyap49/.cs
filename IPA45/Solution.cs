@@ -60,7 +60,7 @@ namespace IPA45_Solution
         }
     }
 
-    class Employee {
+    public class Employee {
         
         private string name;
         private int age;

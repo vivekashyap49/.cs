@@ -91,7 +91,7 @@ public class IPA18
 	}
 }
 
-class Antenna
+public class Antenna
 {
 	private int id;
 	private string name,lead;

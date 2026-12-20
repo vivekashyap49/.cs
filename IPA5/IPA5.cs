@@ -54,7 +54,7 @@ public class IPA5 {
         }
     }
 }
-class Motel
+public class Motel
 {
     private int motelId;
     private string motelName;

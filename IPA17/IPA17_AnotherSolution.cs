@@ -77,7 +77,7 @@ public class IPA17_AnotherSolution
 }    
 
 
-class Stud
+public class Stud
 {
     private int roll;
     private string name;

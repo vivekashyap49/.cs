@@ -82,7 +82,7 @@ public class IPA23 {
         }
     }
 }
-class Institute
+public class Institute
 {
     private int id,placed,clear;
     private string name, location, grade;

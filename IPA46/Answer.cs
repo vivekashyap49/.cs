@@ -54,7 +54,7 @@ public class Answer
         }
     }
 }
-class Player
+public class Player
 {
     public int id;
     public string country,side;
