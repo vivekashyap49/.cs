@@ -40,7 +40,7 @@ public class Count_Word
     {
         Scanner sc = new Scanner();
         string s = sc.nextLine();
-        string[] arr = s.split(" ");
+        string[] arr = s.Split(" ");
         int count=0;
         //Console.WriteLine(JavaCompat.JoinArray(arr));
         for (int i = 0; i < arr.Length; i++) {
