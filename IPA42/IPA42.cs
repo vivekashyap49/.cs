@@ -127,13 +127,13 @@ class Person
         this.gen = gen;
     }   
 }
-class Student extends Person
+class Student : Person
 {
     public string roll, course;
     public int sem;
     public double gpa;
     public Student(string fn, string ln, int age, char gen, string roll, string course, int sem, double gpa) {
-        super(fn, ln, age, gen);
+        base(fn, ln, age, gen);
         this.roll = roll;
         this.course = course;
         this.sem = sem;
@@ -164,13 +164,13 @@ class Student extends Person
         this.gpa = gpa;
     }
 }
-class Faculty extends Person
+class Faculty : Person
 {
     public string id, dept, des;
     public double sal;
     public Faculty(string fn, string ln, int age, char gen, string id, string dept, string des, double sal)
     {
-        super(fn, ln, age, gen);
+        base(fn, ln, age, gen);
         this.id = id;
         this.dept = dept;
         this.des = des;
