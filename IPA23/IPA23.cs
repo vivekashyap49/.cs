@@ -10,19 +10,19 @@ namespace IPA23_IPA23
 public class IPA23 {
     public static void Main(string[] args) {
         Scanner sc = new Scanner();
-        Institute[] in = new Institute[4];
-        for (int j = 0; j < in.Length; j++) {
+        Institute[] institutes = new Institute[4];
+        for (int j = 0; j < institutes.Length; j++) {
             int a = sc.nextInt();sc.nextLine();
             string b = sc.nextLine();
             int c = sc.nextInt();sc.nextLine();
             int d = sc.nextInt();sc.nextLine();
             string e = sc.nextLine();
 
-            in[j] = new Institute(a, b, c, d, e);
+            institutes[j] = new Institute(a, b, c, d, e);
         }
         string loc = sc.nextLine();
         string n = sc.nextLine();
-        int ans1 = FindNumClearancedByLoc(in,loc);
+        int ans1 = FindNumClearancedByLoc(institutes,loc);
         if(ans1!=0)
         {
             Console.WriteLine(ans1);
@@ -31,7 +31,7 @@ public class IPA23 {
         {
             Console.WriteLine("There are no cleared students in this particular location");
         }
-        Institute[] ans2 = UpdateInstitutionGrade(in,n);
+        Institute[] ans2 = UpdateInstitutionGrade(institutes,n);
         if(ans2!=null)
         {
             for (int i = 0; i < ans2.Length; i++) 
@@ -52,25 +52,25 @@ public class IPA23 {
             Console.WriteLine("No Institute is available with the specified name");
         }
     }
-    public static int FindNumClearancedByLoc(Institute[] in, string l)
+    public static int FindNumClearancedByLoc(Institute[] institutes, string l)
     {
         int sum = 0;
-        for (int i = 0; i < in.Length; i++) {
-            if(string.Equals(in[i].getLocation(), l, StringComparison.OrdinalIgnoreCase))
+        for (int i = 0; i < institutes.Length; i++) {
+            if(string.Equals(institutes[i].getLocation(), l, StringComparison.OrdinalIgnoreCase))
             {
-                sum += in[i].getClear();
+                sum += institutes[i].getClear();
             }
         }
         return sum;
     }
-    public static Institute[] UpdateInstitutionGrade(Institute[] in, string n)
+    public static Institute[] UpdateInstitutionGrade(Institute[] institutes, string n)
     {
         Institute[] arr = new Institute[0];
-        for (int i = 0; i < in.Length; i++) {
-            if(string.Equals(in[i].getName(), n, StringComparison.OrdinalIgnoreCase))
+        for (int i = 0; i < institutes.Length; i++) {
+            if(string.Equals(institutes[i].getName(), n, StringComparison.OrdinalIgnoreCase))
             {
                 arr = JavaCompat.CopyOf(arr,arr.Length+1);
-                arr[arr.Length-1] = in[i];
+                arr[arr.Length-1] = institutes[i];
             }
         }
         if(arr.Length>0)
