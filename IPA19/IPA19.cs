@@ -60,7 +60,7 @@ public class IPA19
 		return 0;
 	}
 }
-class Flower
+public class Flower
 {
 	private int flowerId;
 	private string flowerName;

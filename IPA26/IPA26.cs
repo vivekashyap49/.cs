@@ -62,7 +62,7 @@ public class IPA26 {
         }
     }
 }
-class Player2
+public class Player2
 {
     private int id;
     private string name;

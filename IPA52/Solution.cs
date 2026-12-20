@@ -69,7 +69,7 @@ namespace IPA52
         }
     }
 
-    class Employee
+    public class Employee
     {
         private int empId;
         private string empName;

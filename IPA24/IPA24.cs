@@ -61,7 +61,7 @@ public class IPA24
     }
 }
 
-class Inventory
+public class Inventory
 {
     private string id;
     private int max, cur, th;

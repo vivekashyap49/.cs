@@ -83,7 +83,7 @@ public class footwearProgram
 	}
 }
 
-class Footwear
+public class Footwear
 {
 	private int id;
 	private string name;

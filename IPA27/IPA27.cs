@@ -67,7 +67,7 @@ public class IPA27 {
         }
     }
 }
-class Sim2
+public class Sim2
 {
     private int id;
     private string company;

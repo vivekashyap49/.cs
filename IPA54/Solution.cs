@@ -44,7 +44,7 @@ public class Solution
         return count;
     }
 }
-class Course
+public class Course
 {
     private int id;
     private string name;

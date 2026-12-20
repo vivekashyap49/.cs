@@ -52,7 +52,7 @@ public class Solution {
         return null;
     }
 }
-class Course
+public class Course
 {
     public string name, mode;
     public int number;

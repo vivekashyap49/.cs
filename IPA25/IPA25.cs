@@ -73,7 +73,7 @@ public class IPA25 {
         return 0;
     }
 }
-class Cinema
+public class Cinema
 {
     private int id;
     private string director;
