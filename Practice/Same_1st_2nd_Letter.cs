@@ -17,7 +17,7 @@ public class Same_1st_2nd_Letter {
     public static void Main(string[] args) {
         Scanner sc = new Scanner();
         string s = sc.nextLine().ToLowerInvariant();
-        string[] str = s.split(" ");
+        string[] str = s.Split(" ");
         int count=0;
         for (int i = 0; i < str.Length; i++) {
             if(str[i][0]==str[i][str[i].Length-1])
